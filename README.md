@@ -6,7 +6,7 @@
 
 A student-centred university election integrity reporting and information prototype exploring digital rights, privacy and internet freedom in Kenya.
 
-[Explore the prototype](https://uxer-janine.github.io/campus-shield/) 
+[Explore the prototype](https://janinerobi.github.io/campus-shield/) 
 
 ## 1. The problem
 
@@ -138,7 +138,7 @@ These are areas for further exploration, not implemented security features.
 
 ## 6. Try the prototype
 
-[Launch CampusShield](https://uxer-janine.github.io/campus-shield/)
+[Launch CampusShield](https://janinerobi.github.io/campus-shield/)
 
 Explore the reporting journey, review your responses, receive a demonstration code, follow up and browse fictional stories.
 
@@ -173,7 +173,7 @@ It requires no application framework, database or production backend.
 Clone the repository and start the development server:
 
 ```bash
-git clone https://github.com/Uxer-Janine/campus-shield.git
+git clone https://github.com/janinerobi/campus-shield.git
 cd campus-shield
 python tools/dev_server.py
 ```
